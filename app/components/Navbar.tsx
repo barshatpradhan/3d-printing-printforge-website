@@ -5,6 +5,7 @@ import NavLink from "@/app/components/NavLink"
 import { usePathname } from "next/navigation"
 import PFLogoIcon from "@/public/printforge-logo-icon.svg"
 import PFLogo from "@/public/printforge-logo.svg"
+import Image from "next/image";
 
 export default function Navbar() {
   const pathname = usePathname()
@@ -14,13 +15,13 @@ export default function Navbar() {
         <Link href="/">
           <div className="relative cursor-pointer">
             {/* Desktop Logo */}
-            <img
+            <Image
               src={PFLogo.src}
               alt="PrintForge Logo"
               className="w-[200px] h-auto hidden md:block"
             />
             {/* Mobile Logo */}
-            <img
+            <Image
               src={PFLogoIcon.src}
               alt="PrintForge Logo"
               className="w-[40px] h-auto block md:hidden"
