@@ -27,7 +27,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
-        <Image src={HeroImage.src} className="w-[350px] h-auto rounded-lg" alt="Hero Image" />
+        <Image src={HeroImage} className="w-[350px] h-auto rounded-lg" alt="Hero Image" />
       </section>
     </main>
   )

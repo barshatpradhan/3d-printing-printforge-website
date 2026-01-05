@@ -16,21 +16,27 @@ export default function Navbar() {
           <div className="relative cursor-pointer">
             {/* Desktop Logo */}
             <Image
-              src={PFLogo.src}
+              src={PFLogo}
               alt="PrintForge Logo"
-              className="w-[200px] h-auto hidden md:block"
+              className="hidden md:block w-[200px] h-auto"
             />
+
             {/* Mobile Logo */}
             <Image
-              src={PFLogoIcon.src}
+              src={PFLogoIcon}
               alt="PrintForge Logo"
-              className="w-[40px] h-auto block md:hidden"
+              className="block md:hidden w-[40px] h-auto"
             />
           </div>
         </Link>
+
         <ul className="flex items-center gap-1.5">
-          <NavLink href="/3d-models" isActive={pathname.startsWith("/3d-models")}>3D Models</NavLink>
-          <NavLink href="/about" isActive={pathname === "/about"}>About</NavLink>
+          <NavLink href="/3d-models" isActive={pathname.startsWith("/3d-models")}>
+            3D Models
+          </NavLink>
+          <NavLink href="/about" isActive={pathname === "/about"}>
+            About
+          </NavLink>
         </ul>
       </nav>
     </header>
